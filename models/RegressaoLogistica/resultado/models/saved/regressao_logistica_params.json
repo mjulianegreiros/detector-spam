@@ -1,0 +1,20 @@
+{
+  "modelo": "LogisticRegression",
+  "C": 100.0,
+  "max_iter": 1000,
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "lowercase": true
+  },
+  "valores_c_testados": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "criterio_selecao": "maior F1 medio da classe spam (CV de 5 folds)"
+}
