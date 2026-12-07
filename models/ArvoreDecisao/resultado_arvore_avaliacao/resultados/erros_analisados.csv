@@ -1,0 +1,14 @@
+tipo,rotulo,previsto,P_spam,P_spam_outro_modelo,outro_modelo_acertou,mensagem,tamanho,tem_digitos_longos,tem_maiusculas_gritando
+Falso negativo,spam,ham,0.004426002935661637,0.009801095416546555,False,2/2 146tf150p,13,False,False
+Falso negativo,spam,ham,0.00774821455783116,0.009801095416546555,False,Money i have won wining number 946 wot do i do next,51,False,False
+Falso negativo,spam,ham,0.017559194600532013,0.009801095416546555,False,(Bank of Granite issues Strong-Buy) EXPLOSIVE PICK FOR OUR MEMBERS *****UP OVER 300% *********** Nasdaq Symbol CDGT That is a $5.00 per..,137,False,True
+Falso negativo,spam,ham,0.035286329831459164,0.0,False,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs),152,False,False
+Falso negativo,spam,ham,0.04435340369153532,0.0,False,"Hi this is Amy, we will be sending you a free phone number in a couple of days, which will give you an access to all the adult parties...",137,False,False
+Falso negativo,spam,ham,0.06363170831906942,0.009801095416546555,False,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min,65,True,False
+Falso negativo,spam,ham,0.07010607151725692,0.009801095416546555,False,Dorothy@kiefer.com (Bank of Granite issues Strong-Buy) EXPLOSIVE PICK FOR OUR MEMBERS *****UP OVER 300% *********** Nasdaq Symbol CDGT That is a $5.00 per..,156,False,True
+Falso negativo,spam,ham,0.07866775125068777,0.009801095416546555,False,ROMCAPspam Everyone around should be responding well to your presence since you are so warm and outgoing. You are bringing in a real breath of sunshine.,152,False,False
+Falso negativo,spam,ham,0.09949324616763895,0.009801095416546555,False,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX,90,True,True
+Falso negativo,spam,ham,0.22997239889120147,0.009801095416546555,False,Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner,141,False,False
+Falso positivo,ham,spam,0.4244949234680747,0.0,True,Why didn't u call on your lunch?,32,False,False
+Falso positivo,ham,spam,0.3347524142809177,0.009801095416546555,True,Yup next stop.,14,False,False
+Falso positivo,ham,spam,0.2713136427450369,0.009801095416546555,True,"Send ur birthdate with month and year, I will tel u ur LIFE PARTNER'S name. and the method of calculation. Reply must.",118,False,True
