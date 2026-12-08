@@ -2,6 +2,10 @@
 import streamlit as st
 import pandas as pd
 
+from src.services.predicao import classificar_mensagem
+from src.services.historico import salvar_analise
+from src.services.exportacao import exportar_resultados
+
 
 # ==========================================
 # CONFIGURAÇÕES DA PÁGINA
@@ -55,9 +59,29 @@ modelo_selecionado = st.selectbox(
 if st.button("Analisar mensagem"):
     if mensagem.strip() == "":
         st.warning("Digite uma mensagem antes de continuar.")
+
     else:
-        st.write(f"Modelo selecionado: {modelo_selecionado}")
-        st.info("A classificação será implementada em breve.")
+        resultado = classificar_mensagem(
+            mensagem,
+            modelo_selecionado
+        )
+
+        salvar_analise(**resultado)
+
+        st.session_state.historico.append(resultado)
+
+        st.success(
+            f"Classificação: {resultado['classe_prevista'].upper()}"
+        )
+
+        st.write(
+            f"Probabilidade de spam: "
+            f"{resultado['probabilidade']:.2%}"
+        )
+
+        st.write(
+            f"Limiar utilizado: {resultado['threshold']}"
+        )
 
 
 # ==========================================
@@ -96,6 +120,28 @@ if arquivo is not None:
             st.write("Prévia das mensagens:")
             st.dataframe(dados.head())
 
+            if st.button("Classificar mensagens"):
+                resultados = []
+
+                for texto in dados["texto"]:
+                    resultado = classificar_mensagem(
+                        texto,
+                        modelo_selecionado
+                    )
+
+                    resultados.append(resultado)
+                    salvar_analise(**resultado)
+                    st.session_state.historico.append(resultado)
+
+                st.session_state.resultados_lote = resultados
+                st.rerun()
+
+            if "resultados_lote" in st.session_state:
+                st.subheader("Resultados da classificação")
+                st.dataframe(
+                    pd.DataFrame(st.session_state.resultados_lote)
+                )
+
     except Exception as erro:
         st.error(f"Não foi possível ler o arquivo: {erro}")
 
@@ -104,14 +150,36 @@ if arquivo is not None:
 # EXPORTAÇÃO DE RESULTADOS
 # ==========================================
 
+
 st.divider()
 st.subheader("Exportar resultados")
 
-if st.button("Exportar resultados"):
-    st.warning(
-        "Ainda não existem resultados de classificação para exportar."
+if "resultados_lote" in st.session_state:
+    arquivo_csv = exportar_resultados(
+        st.session_state.resultados_lote
     )
 
+    st.download_button(
+        label="Baixar resultados em CSV",
+        data=arquivo_csv,
+        file_name="resultados_classificacao.csv",
+        mime="text/csv"
+    )
+
+elif st.session_state.historico:
+    arquivo_csv = exportar_resultados(
+        st.session_state.historico
+    )
+
+    st.download_button(
+        label="Baixar histórico em CSV",
+        data=arquivo_csv,
+        file_name="historico_classificacoes.csv",
+        mime="text/csv"
+    )
+
+else:
+    st.info("Realize uma classificação antes de exportar.")
 
 # ==========================================
 # DETALHES DA CLASSIFICAÇÃO
