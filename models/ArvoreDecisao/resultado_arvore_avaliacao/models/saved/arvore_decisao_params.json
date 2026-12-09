@@ -1,0 +1,20 @@
+{
+  "modelo": "DecisionTreeClassifier",
+  "max_depth": 20,
+  "random_state": 42,
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "lowercase": true
+  },
+  "valores_profundidade_testados": [
+    3,
+    5,
+    10,
+    20
+  ],
+  "criterio_selecao": "maior F1 medio da classe spam (CV de 5 folds)"
+}

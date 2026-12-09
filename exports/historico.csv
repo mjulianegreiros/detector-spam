@@ -1,0 +1,85 @@
+﻿texto,modelo,threshold,classe_prevista,probabilidade
+"Hey, you won a free prize!",Regressão Logística,0.25,spam,0.5157668866652839
+"Hey, you won a free prize!",Árvore de Decisão,0.5,ham,0.0
+"Hey, you won a free prize! Click here to get it.",Árvore de Decisão,0.5,spam,1.0
+"Olá, Alessandra! Você acabou de ganhar 2 mil reais de graça. Clique aqui para obter o valor.",Regressão Logística,0.25,ham,0.0019448588140171775
+"Olá, Alessandra! Você acabou de ganhar 2 mil reais de graça. Clique aqui para obter o valor.",Árvore de Decisão,0.5,ham,0.009801095416546555
+"Hey, guy! You won 2 thousend dolars! Click here to get it.",Árvore de Decisão,0.5,ham,0.009801095416546555
+"Hey, guy! You won 2 thousend dolars! Click here to get it.",Regressão Logística,0.25,ham,0.015925756324553862
+"Your bank account is locked, verify now",Regressão Logística,0.25,ham,0.15848717683047955
+"Your bank account is locked, verify now",Árvore de Decisão,0.5,ham,0.009801095416546555
+Your package cannot be delivered until you pay a fee,Regressão Logística,0.25,ham,0.04420567776187876
+Your package cannot be delivered until you pay a fee,Árvore de Decisão,0.5,ham,0.009801095416546555
+"""URGENT: Your Microsoft 365 account has been locked due to suspicious sign-in activity. Verify your identity immediately: login-microsftonline-verify.com""",Regressão Logística,0.25,spam,0.6528900373786711
+"Hi, are you at your desk? I'm in a meeting and can't call. I need a quick favor — grab five $200 gift cards for client gifts and send me the codes. I'll reimburse you. Keep this confidential.",Regressão Logística,0.25,ham,0.003682027844304524
+"Hi, are you at your desk? I'm in a meeting and can't call. I need a quick favor — grab five $200 gift cards for client gifts and send me the codes. I'll reimburse you. Keep this confidential.",Árvore de Decisão,0.5,ham,0.0
+"""Please update our remittance details, we recently switched banks. New account: 4471-2298-01. Thanks, Accounting Dept.""",Árvore de Decisão,0.5,ham,0.009801095416546555
+"Please update our remittance details, we recently switched banks. New account: 4471-2298-01. Thanks, Accounting Dept.",Árvore de Decisão,0.5,ham,0.009801095416546555
+"Please update our remittance details, we recently switched banks. New account: 4471-2298-01. Thanks, Accounting Dept.",Regressão Logística,0.25,ham,0.10864069254244277
+"Please update our remittance details, we recently switched banks. New account: 4471-2298-01. Thanks, Accounting Dept.",Regressão Logística,0.25,ham,0.10864069254244277
+URGENT: Your Microsoft 365 account has been locked due to suspicious sign-in activity. Verify your identity immediately: login-microsftonline-verify.com,Regressão Logística,0.25,spam,0.6528900373786711
+"Chase Alert: A $849.00 payment was attempted on your card ending 4532. If this wasn't you, secure your account now: chase-secure-verify.com",Regressão Logística,0.25,spam,0.6765474619967173
+Your password expires today. Re-verify to avoid losing access to your email. Click here to continue.,Regressão Logística,0.25,spam,0.28511704568410273
+USPS: Your package is on hold due to an incomplete address. Confirm your details within 12 hours to avoid return: usps-redelivery.example/track,Regressão Logística,0.25,spam,0.3495810350611145
+FedEx: Failed delivery attempt. Your package will be returned if not claimed by 5PM. Pay $1.95 to reschedule: fedex-reschedule.com,Regressão Logística,0.25,spam,0.34931069157452865
+UPS Alert: We missed you today. Reschedule your delivery now or your parcel will be returned: ups-delivery-help.com,Regressão Logística,0.25,spam,0.9098469898474775
+Congratulations! You've been selected to receive a $500 Walmart gift card. Claim your prize here: walmart-winner.fake.com,Regressão Logística,0.25,spam,0.9893533030219499
+WINNER! You're our 1000th visitor today. Claim your FREE iPhone 15 Pro now: apple-free.scam.net. Expires in 24 hours!,Regressão Logística,0.25,spam,0.9777327971335096
+"IRS NOTICE: You qualify for a $1,247 tax refund. Claim now before deadline: irs-refunds.fake.gov",Regressão Logística,0.25,spam,0.8730726638255628
+ACT NOW!!! Your account will be PERMANENTLY SUSPENDED in 24 hours!!! Click here immediately to verify or lose all your data!!!,Regressão Logística,0.25,spam,0.3435827056847103
+FINAL NOTICE: Your subscription has expired. Your data will be DELETED in 1 hour. Renew NOW to keep your files.,Regressão Logística,0.25,spam,0.3990987559251576
+LIMITED TIME OFFER: 90% DISCOUNT on all products! Only 3 spots left! Buy now or miss out FOREVER!!!,Regressão Logística,0.25,ham,0.07453581513887733
+"Hi, are you at your desk? I'm in a meeting and can't call. I need a quick favor — grab five $200 gift cards for client gifts and send me the codes. I'll reimburse you. Keep this confidential.",Regressão Logística,0.25,ham,0.003682027844304524
+"Please update our remittance details, we recently switched banks. New account: 4471-2298-01. Thanks, Accounting Dept.",Regressão Logística,0.25,ham,0.10864069254244277
+"Hi Sarah, are we still meeting at 6 tonight?   ",Regressão Logística,0.25,ham,0.000277861111651434
+URGENT: Your Microsoft 365 account has been locked due to suspicious sign-in activity. Verify your identity immediately: login-microsftonline-verify.com,Regressão Logística,0.25,spam,0.6528900373786711
+"Chase Alert: A $849.00 payment was attempted on your card ending 4532. If this wasn't you, secure your account now: chase-secure-verify.com",Regressão Logística,0.25,spam,0.6765474619967173
+Your password expires today. Re-verify to avoid losing access to your email. Click here to continue.,Regressão Logística,0.25,spam,0.28511704568410273
+USPS: Your package is on hold due to an incomplete address. Confirm your details within 12 hours to avoid return: usps-redelivery.example/track,Regressão Logística,0.25,spam,0.3495810350611145
+FedEx: Failed delivery attempt. Your package will be returned if not claimed by 5PM. Pay $1.95 to reschedule: fedex-reschedule.com,Regressão Logística,0.25,spam,0.34931069157452865
+UPS Alert: We missed you today. Reschedule your delivery now or your parcel will be returned: ups-delivery-help.com,Regressão Logística,0.25,spam,0.9098469898474775
+Congratulations! You've been selected to receive a $500 Walmart gift card. Claim your prize here: walmart-winner.fake.com,Regressão Logística,0.25,spam,0.9893533030219499
+WINNER! You're our 1000th visitor today. Claim your FREE iPhone 15 Pro now: apple-free.scam.net. Expires in 24 hours!,Regressão Logística,0.25,spam,0.9777327971335096
+"IRS NOTICE: You qualify for a $1,247 tax refund. Claim now before deadline: irs-refunds.fake.gov",Regressão Logística,0.25,spam,0.8730726638255628
+ACT NOW!!! Your account will be PERMANENTLY SUSPENDED in 24 hours!!! Click here immediately to verify or lose all your data!!!,Regressão Logística,0.25,spam,0.3435827056847103
+FINAL NOTICE: Your subscription has expired. Your data will be DELETED in 1 hour. Renew NOW to keep your files.,Regressão Logística,0.25,spam,0.3990987559251576
+LIMITED TIME OFFER: 90% DISCOUNT on all products! Only 3 spots left! Buy now or miss out FOREVER!!!,Regressão Logística,0.25,ham,0.07453581513887733
+"Hi, are you at your desk? I'm in a meeting and can't call. I need a quick favor — grab five $200 gift cards for client gifts and send me the codes. I'll reimburse you. Keep this confidential.",Regressão Logística,0.25,ham,0.003682027844304524
+"Please update our remittance details, we recently switched banks. New account: 4471-2298-01. Thanks, Accounting Dept.",Regressão Logística,0.25,ham,0.10864069254244277
+"Hi Sarah, are we still meeting at 6 tonight?   ",Regressão Logística,0.25,ham,0.000277861111651434
+URGENT: Your Microsoft 365 account has been locked due to suspicious sign-in activity. Verify your identity immediately: login-microsftonline-verify.com,Regressão Logística,0.25,spam,0.6528900373786711
+"Chase Alert: A $849.00 payment was attempted on your card ending 4532. If this wasn't you, secure your account now: chase-secure-verify.com",Regressão Logística,0.25,spam,0.6765474619967173
+Your password expires today. Re-verify to avoid losing access to your email. Click here to continue.,Regressão Logística,0.25,spam,0.28511704568410273
+USPS: Your package is on hold due to an incomplete address. Confirm your details within 12 hours to avoid return: usps-redelivery.example/track,Regressão Logística,0.25,spam,0.3495810350611145
+FedEx: Failed delivery attempt. Your package will be returned if not claimed by 5PM. Pay $1.95 to reschedule: fedex-reschedule.com,Regressão Logística,0.25,spam,0.34931069157452865
+UPS Alert: We missed you today. Reschedule your delivery now or your parcel will be returned: ups-delivery-help.com,Regressão Logística,0.25,spam,0.9098469898474775
+Congratulations! You've been selected to receive a $500 Walmart gift card. Claim your prize here: walmart-winner.fake.com,Regressão Logística,0.25,spam,0.9893533030219499
+WINNER! You're our 1000th visitor today. Claim your FREE iPhone 15 Pro now: apple-free.scam.net. Expires in 24 hours!,Regressão Logística,0.25,spam,0.9777327971335096
+"IRS NOTICE: You qualify for a $1,247 tax refund. Claim now before deadline: irs-refunds.fake.gov",Regressão Logística,0.25,spam,0.8730726638255628
+ACT NOW!!! Your account will be PERMANENTLY SUSPENDED in 24 hours!!! Click here immediately to verify or lose all your data!!!,Regressão Logística,0.25,spam,0.3435827056847103
+FINAL NOTICE: Your subscription has expired. Your data will be DELETED in 1 hour. Renew NOW to keep your files.,Regressão Logística,0.25,spam,0.3990987559251576
+LIMITED TIME OFFER: 90% DISCOUNT on all products! Only 3 spots left! Buy now or miss out FOREVER!!!,Regressão Logística,0.25,ham,0.07453581513887733
+"Hi, are you at your desk? I'm in a meeting and can't call. I need a quick favor — grab five $200 gift cards for client gifts and send me the codes. I'll reimburse you. Keep this confidential.",Regressão Logística,0.25,ham,0.003682027844304524
+"Please update our remittance details, we recently switched banks. New account: 4471-2298-01. Thanks, Accounting Dept.",Regressão Logística,0.25,ham,0.10864069254244277
+"Hi Sarah, are we still meeting at 6 tonight?   ",Regressão Logística,0.25,ham,0.000277861111651434
+"Hey, you won a big prize! Click here to get it.",Regressão Logística,0.25,ham,0.05752904537229414
+"Hey, you won a big prize! Click here to get it.",Regressão Logística,0.25,ham,0.05752904537229414
+"Hey, you won a big prize! Click here to get it.",Regressão Logística,0.25,ham,0.05752904537229414
+"CRngratulations! Hey, you won a big prize! Click here to get it.",Regressão Logística,0.25,ham,0.05752904537229414
+"Congratulations! Hey, you won a big prize! Click here to get it.",Regressão Logística,0.25,ham,0.08182628053711608
+Congratulations! You won a lot of money! Click here to get it!,Regressão Logística,0.25,ham,0.022095086430158437
+URGENT: Your Microsoft 365 account has been locked due to suspicious sign-in activity. Verify your identity immediately: login-microsftonline-verify.com,Regressão Logística,0.25,spam,0.6528900373786711
+"Chase Alert: A $849.00 payment was attempted on your card ending 4532. If this wasn't you, secure your account now: chase-secure-verify.com",Regressão Logística,0.25,spam,0.6765474619967173
+Your password expires today. Re-verify to avoid losing access to your email. Click here to continue.,Regressão Logística,0.25,spam,0.28511704568410273
+USPS: Your package is on hold due to an incomplete address. Confirm your details within 12 hours to avoid return: usps-redelivery.example/track,Regressão Logística,0.25,spam,0.3495810350611145
+FedEx: Failed delivery attempt. Your package will be returned if not claimed by 5PM. Pay $1.95 to reschedule: fedex-reschedule.com,Regressão Logística,0.25,spam,0.34931069157452865
+UPS Alert: We missed you today. Reschedule your delivery now or your parcel will be returned: ups-delivery-help.com,Regressão Logística,0.25,spam,0.9098469898474775
+Congratulations! You've been selected to receive a $500 Walmart gift card. Claim your prize here: walmart-winner.fake.com,Regressão Logística,0.25,spam,0.9893533030219499
+WINNER! You're our 1000th visitor today. Claim your FREE iPhone 15 Pro now: apple-free.scam.net. Expires in 24 hours!,Regressão Logística,0.25,spam,0.9777327971335096
+"IRS NOTICE: You qualify for a $1,247 tax refund. Claim now before deadline: irs-refunds.fake.gov",Regressão Logística,0.25,spam,0.8730726638255628
+ACT NOW!!! Your account will be PERMANENTLY SUSPENDED in 24 hours!!! Click here immediately to verify or lose all your data!!!,Regressão Logística,0.25,spam,0.3435827056847103
+FINAL NOTICE: Your subscription has expired. Your data will be DELETED in 1 hour. Renew NOW to keep your files.,Regressão Logística,0.25,spam,0.3990987559251576
+LIMITED TIME OFFER: 90% DISCOUNT on all products! Only 3 spots left! Buy now or miss out FOREVER!!!,Regressão Logística,0.25,ham,0.07453581513887733
+"Hi, are you at your desk? I'm in a meeting and can't call. I need a quick favor — grab five $200 gift cards for client gifts and send me the codes. I'll reimburse you. Keep this confidential.",Regressão Logística,0.25,ham,0.003682027844304524
+"Please update our remittance details, we recently switched banks. New account: 4471-2298-01. Thanks, Accounting Dept.",Regressão Logística,0.25,ham,0.10864069254244277
+"Hi Sarah, are we still meeting at 6 tonight?   ",Regressão Logística,0.25,ham,0.000277861111651434
